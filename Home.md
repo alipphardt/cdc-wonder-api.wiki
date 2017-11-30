@@ -1,1 +1,1 @@
-Welcome to the cdc-wonder-api wiki!
+Welcome to the CDC WONDER API wiki. Currently, the wiki only contains a reference for the Detailed Mortality database. Additional databases will be added to the wiki over time.
