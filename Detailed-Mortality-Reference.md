@@ -38,7 +38,7 @@
 </ol>
 <p>&nbsp;</p>
 <h2><a id="creatingRequest"></a>Example Python Scripts</h2>
-<p>For Python examples of creating, sending, and processing a request, as well as running some basic visualizations, see [https://github.com/alipphardt/cdc-wonder-api/blob/master/CDC%2BWONDER%2BAPI%2BExample.ipynb](https://github.com/alipphardt/cdc-wonder-api/blob/master/CDC%2BWONDER%2BAPI%2BExample.ipynb)</p>
+<p>For Python examples of creating, sending, and processing a request, as well as running some basic visualizations, see <a href="https://github.com/alipphardt/cdc-wonder-api/blob/master/CDC%2BWONDER%2BAPI%2BExample.ipynb">https://github.com/alipphardt/cdc-wonder-api/blob/master/CDC%2BWONDER%2BAPI%2BExample.ipynb</a></p>
 <p>&nbsp;</p>
 
 <h2><a id="referenceParameters"></a>Reference for All Request Parameters</h2>
